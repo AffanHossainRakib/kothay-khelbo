@@ -1,0 +1,15 @@
+# maestro test -p web --headless .maestro/demo-login/03-admin.yaml
+# One-click demo login as the admin lands on the dashboard with its stat cards.
+url: http://localhost:3000
+---
+- launchApp:
+    clearState: true
+- openLink: http://localhost:3000/login
+- scrollUntilVisible:
+    element:
+      id: "Log in as the demo admin"
+- tapOn:
+    id: "Log in as the demo admin"
+- extendedWaitUntil:
+    visible: "Live venues"
+    timeout: 15000

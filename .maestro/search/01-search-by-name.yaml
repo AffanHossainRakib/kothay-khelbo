@@ -1,0 +1,17 @@
+# maestro test -p web --headless .maestro/search/01-search-by-name.yaml
+# Typing in the search box filters the venue list (debounced into the URL).
+url: http://localhost:3000
+---
+- launchApp:
+    clearState: true
+- openLink: http://localhost:3000/venues
+- scrollUntilVisible:
+    element: "Aftabnagar Arena"
+- scrollUntilVisible:
+    direction: UP
+    element: "Search by venue name or address.*"
+- tapOn: "Search by venue name or address.*"
+- inputText: "Rampura"
+- scrollUntilVisible:
+    element: "Rampura Kickoff Turf"
+- assertNotVisible: "Aftabnagar Arena"

@@ -1,0 +1,10 @@
+# maestro test -p web --headless .maestro/search/02-area-link.yaml
+# Filters live in the URL: opening ?area=motijheel shows only Motijheel venues.
+url: http://localhost:3000
+---
+- launchApp:
+    clearState: true
+- openLink: http://localhost:3000/venues?area=motijheel
+- scrollUntilVisible:
+    element: "Motijheel Sports Hub"
+- assertNotVisible: "Rampura Kickoff Turf"

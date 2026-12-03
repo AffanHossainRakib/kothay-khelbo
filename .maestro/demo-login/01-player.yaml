@@ -1,0 +1,15 @@
+# maestro test -p web --headless .maestro/demo-login/01-player.yaml
+# One-click demo login as the player lands on My bookings.
+url: http://localhost:3000
+---
+- launchApp:
+    clearState: true
+- openLink: http://localhost:3000/login
+- scrollUntilVisible:
+    element:
+      id: "Log in as the demo player"
+- tapOn:
+    id: "Log in as the demo player"
+- extendedWaitUntil:
+    visible: "My bookings"
+    timeout: 15000

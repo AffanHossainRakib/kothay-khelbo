@@ -1,0 +1,34 @@
+# maestro test -p web --headless .maestro/booking/01-book-to-gateway.yaml
+# Demo player picks the first free hour today at Motijheel Sports Hub, gets the
+# 10-minute hold on checkout, and is sent to the SSLCommerz sandbox page.
+# Needs a free hour left today (run before about 10 PM). The hold expires on its own.
+url: http://localhost:3000
+---
+- launchApp:
+    clearState: true
+- openLink: http://localhost:3000/login
+- scrollUntilVisible:
+    element:
+      id: "Log in as the demo player"
+- tapOn:
+    id: "Log in as the demo player"
+- extendedWaitUntil:
+    visible: "My bookings"
+    timeout: 15000
+- openLink: http://localhost:3000/venues/a0000000-0000-4000-8000-000000000006
+- scrollUntilVisible:
+    element:
+      id: ".*, available"
+- tapOn:
+    id: ".*, available"
+    index: 0
+- tapOn: "Continue to payment"
+- assertVisible: "Checkout"
+- assertVisible: "Hours held until.*"
+# The header takes two rows below 1024 px, so the Pay button can start below the fold.
+- scrollUntilVisible:
+    element: "Pay ৳.*"
+- tapOn: "Pay ৳.*"
+- extendedWaitUntil:
+    visible: ".*Mobile Banking.*"
+    timeout: 20000

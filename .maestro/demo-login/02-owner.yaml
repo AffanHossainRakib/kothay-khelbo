@@ -1,0 +1,15 @@
+# maestro test -p web --headless .maestro/demo-login/02-owner.yaml
+# One-click demo login as the owner lands on the owner overview.
+url: http://localhost:3000
+---
+- launchApp:
+    clearState: true
+- openLink: http://localhost:3000/login
+- scrollUntilVisible:
+    element:
+      id: "Log in as the demo owner"
+- tapOn:
+    id: "Log in as the demo owner"
+- extendedWaitUntil:
+    visible: "Today's schedule"
+    timeout: 15000

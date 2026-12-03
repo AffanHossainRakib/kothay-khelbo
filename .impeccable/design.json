@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-23T07:18:12.201Z",
+  "title": "Design System: Kothay Khelbo",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(25.2% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted ink",
+        "canonical": "oklch(52.4% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "White ground",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "surface-soft": {
+        "role": "neutral",
+        "displayName": "Soft grey surface",
+        "canonical": "oklch(97.6% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(94.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "control-line": {
+        "role": "neutral",
+        "displayName": "Control line",
+        "canonical": "oklch(89.8% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "coral": {
+        "role": "primary",
+        "displayName": "Coral",
+        "canonical": "oklch(58.8% 0.197 27.9)",
+        "tonalRamp": [
+          "#1c0202",
+          "#490404",
+          "#7c0408",
+          "#b2000b",
+          "#dd3e36",
+          "#f57b6e",
+          "#ffb2a6",
+          "#ffe2dc"
+        ]
+      },
+      "error": {
+        "role": "error",
+        "displayName": "Error red",
+        "canonical": "oklch(50.0% 0.182 29.5)",
+        "tonalRamp": [
+          "#1b0302",
+          "#470905",
+          "#78120b",
+          "#ad1b11",
+          "#d74839",
+          "#f0806f",
+          "#ffb4a8",
+          "#ffe3dc"
+        ]
+      },
+      "dark-ground": {
+        "role": "neutral",
+        "displayName": "Night ground",
+        "canonical": "oklch(18.2% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "dark-card": {
+        "role": "neutral",
+        "displayName": "Night card",
+        "canonical": "oklch(21.8% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Night ink",
+        "canonical": "oklch(94.6% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "dark-ink-muted": {
+        "role": "neutral",
+        "displayName": "Night muted ink",
+        "canonical": "oklch(71.5% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "dark-hairline": {
+        "role": "neutral",
+        "displayName": "Night hairline",
+        "canonical": "oklch(30.1% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "dark-coral": {
+        "role": "primary",
+        "displayName": "Night coral",
+        "canonical": "oklch(71.0% 0.183 26.6)",
+        "tonalRamp": [
+          "#1b0302",
+          "#470908",
+          "#781012",
+          "#ad181c",
+          "#d84640",
+          "#f07f74",
+          "#ffb4ab",
+          "#ffe3de"
+        ]
+      },
+      "dark-on-coral": {
+        "role": "neutral",
+        "displayName": "Text on night coral",
+        "canonical": "oklch(17.8% 0.037 27.4)",
+        "tonalRamp": [
+          "#0f0a09",
+          "#2d211f",
+          "#4e3a38",
+          "#715652",
+          "#957874",
+          "#b69e9b",
+          "#d7c6c4",
+          "#f5eceb"
+        ]
+      },
+      "dark-error": {
+        "role": "error",
+        "displayName": "Night error red",
+        "canonical": "oklch(70.9% 0.170 26.5)",
+        "tonalRamp": [
+          "#1a0303",
+          "#450c0b",
+          "#751817",
+          "#a82423",
+          "#d24d46",
+          "#eb8278",
+          "#feb5ad",
+          "#ffe4df"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "page-title": {
+        "displayName": "Page title",
+        "purpose": "One per page: home, search, venue, every dashboard page."
+      },
+      "section-title": {
+        "displayName": "Section title",
+        "purpose": "Venue page sections, home lists, the booking box title."
+      },
+      "card-title": {
+        "displayName": "Card title",
+        "purpose": "Venue and booking card names."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; 14px muted for secondary lines."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Search segment labels, tag pills, hour chips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "float",
+        "value": "0 3px 12px rgb(0 0 0 / 0.08)",
+        "purpose": "Search pill, booking box, auth card, menu pill on hover (0.5 alpha in dark mode)."
+      },
+      {
+        "name": "lift",
+        "value": "0 6px 20px rgb(0 0 0 / 0.12)",
+        "purpose": "Open menus and hover lift (0.6 alpha in dark mode)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "photo-hover",
+        "value": "transform 300ms ease-out, scale(1.03)",
+        "purpose": "Venue card photo on hover."
+      },
+      {
+        "name": "state-change",
+        "value": "150ms",
+        "purpose": "Colour and border changes; all motion off under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action in a view: Continue to payment, Log in, Search venues.",
+      "html": "<button class=\"ds-btn-primary\">Continue to payment</button>",
+      "css": ".ds-btn-primary { font-family: Figtree, system-ui, sans-serif; background: var(--primary, #d93a32); color: var(--primary-foreground, #fff); height: 48px; padding: 0 24px; border: 1px solid transparent; border-radius: 10px; font-size: 16px; font-weight: 600; cursor: pointer; transition: background-color 150ms; } .ds-btn-primary:hover { background: color-mix(in oklab, var(--primary, #d93a32), black 12%); } .ds-btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 3px rgb(34 34 34 / 0.5); } .ds-btn-primary:disabled { background: var(--border, #ebebeb); color: var(--muted-foreground, #6a6a6a); cursor: not-allowed; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary actions next to a primary one.",
+      "html": "<button class=\"ds-btn-outline\">Details</button>",
+      "css": ".ds-btn-outline { font-family: Figtree, system-ui, sans-serif; background: var(--background, #fff); color: var(--foreground, #222); height: 40px; padding: 0 16px; border: 1px solid var(--input, #ddd); border-radius: 10px; font-size: 14px; font-weight: 600; cursor: pointer; transition: border-color 150ms; } .ds-btn-outline:hover { border-color: var(--foreground, #222); } .ds-btn-outline:focus-visible { outline: none; box-shadow: 0 0 0 3px rgb(34 34 34 / 0.5); }"
+    },
+    {
+      "name": "Search Pill",
+      "kind": "input",
+      "refersTo": "search-pill",
+      "description": "Header search: Where, Sport, When segments and the round coral search button.",
+      "html": "<form class=\"ds-search\"><div class=\"ds-seg\"><b>Where</b><span>Any area</span></div><div class=\"ds-seg\"><b>Sport</b><span>Any sport</span></div><div class=\"ds-seg ds-seg-last\"><b>When</b><span>Any day</span></div><button type=\"button\" class=\"ds-search-go\" aria-label=\"Search venues\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-4-4\"/></svg></button></form>",
+      "css": ".ds-search { font-family: Figtree, system-ui, sans-serif; display: grid; grid-template-columns: 1.1fr 1fr 1fr auto; align-items: center; width: 640px; max-width: 100%; padding: 6px; border: 1px solid var(--input, #ddd); border-radius: 9999px; background: var(--background, #fff); box-shadow: 0 3px 12px rgb(0 0 0 / 0.08); } .ds-seg { position: relative; display: flex; flex-direction: column; padding: 6px 24px; border-radius: 9999px; cursor: pointer; transition: background-color 150ms; } .ds-seg:hover { background: var(--muted, #f7f7f7); } .ds-seg:not(.ds-seg-last)::after { content: \"\"; position: absolute; right: 0; top: 25%; height: 50%; width: 1px; background: var(--border, #ebebeb); } .ds-seg b { font-size: 12px; font-weight: 700; color: var(--foreground, #222); } .ds-seg span { font-size: 14px; color: var(--muted-foreground, #6a6a6a); } .ds-search-go { width: 48px; height: 48px; display: grid; place-items: center; border: 0; border-radius: 9999px; background: var(--primary, #d93a32); color: var(--primary-foreground, #fff); cursor: pointer; } .ds-search-go:focus-visible { outline: none; box-shadow: 0 0 0 3px rgb(34 34 34 / 0.5); }"
+    },
+    {
+      "name": "Sport Tabs",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Icon tabs under the header on home and search; the selected tab is ink with a 2px underline.",
+      "html": "<nav class=\"ds-tabs\"><a class=\"ds-tab ds-tab-on\" href=\"#\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/></svg>All sports</a><a class=\"ds-tab\" href=\"#\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m12 7 4 3-1.5 5h-5L8 10z\"/></svg>Football</a><a class=\"ds-tab\" href=\"#\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path d=\"M5 19 16 8M14 6l4 4\"/><circle cx=\"18\" cy=\"18\" r=\"2\"/></svg>Cricket</a></nav>",
+      "css": ".ds-tabs { font-family: Figtree, system-ui, sans-serif; display: flex; gap: 36px; border-bottom: 1px solid var(--border, #ebebeb); } .ds-tab { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 4px 0 12px; margin-bottom: -1px; border-bottom: 2px solid transparent; font-size: 13px; font-weight: 600; color: var(--muted-foreground, #6a6a6a); text-decoration: none; transition: color 150ms, border-color 150ms; } .ds-tab:hover { color: var(--foreground, #222); border-color: var(--border, #ebebeb); } .ds-tab-on, .ds-tab-on:hover { color: var(--foreground, #222); border-color: var(--foreground, #222); } .ds-tab:focus-visible { outline: none; box-shadow: 0 0 0 3px rgb(34 34 34 / 0.5); }"
+    },
+    {
+      "name": "Venue Card",
+      "kind": "card",
+      "refersTo": null,
+      "description": "Photo-led listing card: tag pill, name and rating, area and sports, price, hours chip. The grey block stands in for the venue photo.",
+      "html": "<a class=\"ds-venue\" href=\"#\"><div class=\"ds-venue-img\"><span class=\"ds-tag\">Open till 2 AM</span></div><div class=\"ds-venue-row\"><b>Aftabnagar Arena</b><span>&#9733; 4.2</span></div><p class=\"ds-venue-meta\">Aftabnagar &middot; Football, Cricket</p><p class=\"ds-venue-price\"><span>from </span><b>&#2547;1,500</b> per hour</p><span class=\"ds-chip\">6 AM to 2 AM</span></a>",
+      "css": ".ds-venue { font-family: Figtree, system-ui, sans-serif; display: flex; flex-direction: column; gap: 2px; width: 280px; color: var(--foreground, #222); text-decoration: none; } .ds-venue-img { position: relative; aspect-ratio: 20 / 19; margin-bottom: 10px; border-radius: 14px; background: var(--muted, #f7f7f7); } .ds-tag { position: absolute; top: 12px; left: 12px; padding: 4px 10px; border-radius: 9999px; background: var(--background, #fff); font-size: 12px; font-weight: 700; } .ds-venue-row { display: flex; justify-content: space-between; font-size: 15px; } .ds-venue-row span { font-size: 14px; } .ds-venue-meta { margin: 0; font-size: 14px; color: var(--muted-foreground, #6a6a6a); } .ds-venue-price { margin: 4px 0 8px; font-size: 15px; } .ds-venue-price span { color: var(--muted-foreground, #6a6a6a); } .ds-chip { align-self: flex-start; padding: 4px 10px; border: 1px solid var(--input, #ddd); border-radius: 9999px; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-venue:focus-visible { outline: none; box-shadow: 0 0 0 3px rgb(34 34 34 / 0.5); border-radius: 14px; }"
+    },
+    {
+      "name": "Hour Slots",
+      "kind": "custom",
+      "refersTo": "hour-slot-picked",
+      "description": "Slot picker hours: free, picked (coral), peak (ink dot), booked (struck through).",
+      "html": "<div class=\"ds-slots\"><button class=\"ds-slot\"><b>5 PM</b><span>&#2547;2,000</span></button><button class=\"ds-slot ds-slot-on\" aria-pressed=\"true\"><b>6 PM</b><span>&#2547;2,600</span><i></i></button><button class=\"ds-slot\"><b>7 PM</b><span>&#2547;2,600</span><i></i></button><button class=\"ds-slot ds-slot-booked\" disabled><b>8 PM</b><span>Booked</span></button></div>",
+      "css": ".ds-slots { font-family: Figtree, system-ui, sans-serif; display: grid; grid-template-columns: repeat(4, 88px); gap: 8px; } .ds-slot { position: relative; min-height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid var(--input, #ddd); border-radius: 14px; background: var(--background, #fff); color: var(--foreground, #222); cursor: pointer; font-variant-numeric: tabular-nums; transition: border-color 150ms; } .ds-slot b { font-size: 14px; } .ds-slot span { font-size: 12px; color: var(--muted-foreground, #6a6a6a); } .ds-slot:hover { border-color: var(--foreground, #222); } .ds-slot i { position: absolute; top: 6px; right: 6px; width: 6px; height: 6px; border-radius: 9999px; background: var(--peak, #222); } .ds-slot-on, .ds-slot-on:hover { background: var(--primary, #d93a32); border-color: var(--primary, #d93a32); color: var(--primary-foreground, #fff); } .ds-slot-on span { color: inherit; } .ds-slot-on i { background: var(--primary-foreground, #fff); } .ds-slot-booked { border-color: transparent; background: var(--muted, #f7f7f7); color: var(--muted-foreground, #6a6a6a); text-decoration: line-through; cursor: not-allowed; } .ds-slot:focus-visible { outline: none; box-shadow: 0 0 0 3px rgb(34 34 34 / 0.5); }"
+    },
+    {
+      "name": "Status Badges",
+      "kind": "chip",
+      "refersTo": "status-confirmed",
+      "description": "One monochrome mapping for every status.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-badge ds-ok\">Confirmed</span><span class=\"ds-badge ds-wait\">Pending payment</span><span class=\"ds-badge ds-done\">Completed</span><span class=\"ds-badge ds-bad\">Cancelled</span></div>",
+      "css": ".ds-badges { font-family: Figtree, system-ui, sans-serif; display: flex; gap: 8px; } .ds-badge { display: inline-flex; align-items: center; height: 20px; padding: 0 8px; border: 1px solid transparent; border-radius: 9999px; font-size: 12px; font-weight: 500; white-space: nowrap; } .ds-ok { background: var(--foreground, #222); color: var(--background, #fff); } .ds-wait { border: 1px dashed var(--muted-foreground, #6a6a6a); color: var(--foreground, #222); } .ds-done { border-color: var(--border, #ebebeb); background: var(--secondary, #f7f7f7); color: var(--muted-foreground, #6a6a6a); } .ds-bad { background: color-mix(in oklab, var(--destructive, #b42318) 10%, transparent); color: var(--destructive, #b42318); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Browse Dhaka's turfs the way you browse stays.",
+    "overview": "Browse Dhaka's turfs the way you browse stays. One segmented search in the header, a row of sport tabs, and a photo-led grid where every card already says what it costs and when it's open. Familiar marketplace patterns (players already know them from Airbnb and Booking.com), executed with restraint: white ground, near-black ink, one coral colour, hairline borders, real photos doing the talking.\n\nThe world refuses the hero-banner-plus-feature-cards landing page. The home page opens straight on real venues with hours free today.\n\nMode by surface: public pages (home, search, venue) are Persuade and carry the world in full. Dashboards (player, owner, admin) and auth are Operate: same tokens, type and shapes, applied quietly; no photos except where the content is a venue.\n\nSource of truth: `app/globals.css` (tokens for light and `.dark`). This file describes them; it never overrides them.",
+    "keyCharacteristics": [
+      "One segmented search in the header",
+      "Sport tabs with line icons",
+      "Photo-led venue grid with white tag pills and hour chips",
+      "One coral accent; everything else ink, white and soft grey",
+      "Figtree throughout, tabular numbers for money and hours"
+    ],
+    "rules": [
+      {
+        "name": "One accent",
+        "body": "Coral is the only hue. Status badges are monochrome: confirmed/paid/approved/active are solid ink pills, pending is dashed, finished is grey, problems use the error red.",
+        "section": "colors"
+      },
+      {
+        "name": "Peak is ink",
+        "body": "The peak-price marker is a small ink dot (`--peak`) with a \"Peak\" legend, never a second colour.",
+        "section": "colors"
+      },
+      {
+        "name": "No coral small text on grey",
+        "body": "Coral on `#f7f7f7` is 4.26:1; links are ink and underlined.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do let real venue photos carry the colour.",
+      "Do keep one coral element per view as the main action.",
+      "Do show real data (prices, hours, counts) in every block.",
+      "Do use the ink dot for peak prices.",
+      "Do keep shadows to the search pill, floating boxes and hover."
+    ],
+    "donts": [
+      "Don't add gradients, glows, or tinted backgrounds.",
+      "Don't use coral for links, icons, or success.",
+      "Don't add feature-card grids, invented ratings, or \"trusted by\" strips.",
+      "Don't bring back lime or any second accent.",
+      "Don't put a border and a wide shadow on the same card."
+    ]
+  }
+}

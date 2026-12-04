@@ -1,11 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { DateFieldButton, DatePicker } from "@/components/shared/DatePicker";
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { addDays, todayInDhaka } from "@/lib/dhaka-date";
 import { activeFilterCount, type VenueSearch } from "@/lib/schemas/venue";
 import type { Area, Sport } from "@/types/venue";
 import { useVenueSearch } from "./useVenueSearch";
@@ -25,7 +25,6 @@ export function VenueFilters({
   idPrefix: string;
 }) {
   const { search, update } = useVenueSearch();
-  const today = todayInDhaka();
 
   return (
     <div className="flex flex-col gap-6">
@@ -67,14 +66,12 @@ export function VenueFilters({
         <Label htmlFor={`${idPrefix}-date`} className="text-base font-semibold">
           Free on date
         </Label>
-        <Input
-          id={`${idPrefix}-date`}
-          type="date"
-          min={today}
-          max={addDays(today, 13)}
+        <DatePicker
           value={search.date ?? ""}
-          onChange={(e) => update({ date: e.target.value || undefined })}
-        />
+          onChange={(date) => update({ date: date || undefined })}
+        >
+          <DateFieldButton id={`${idPrefix}-date`} value={search.date ?? ""} />
+        </DatePicker>
         <p className="text-xs text-muted-foreground">
           Shows venues with at least one free hour that day.
         </p>

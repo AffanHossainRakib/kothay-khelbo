@@ -3,8 +3,8 @@
 import { SearchIcon } from "lucide-react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
+import { DateFieldButton, DatePicker } from "@/components/shared/DatePicker";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import {
   Select,
@@ -116,18 +116,15 @@ export function HeaderSearchForm({
             >
               {v.date ? formatDate(dateAtNoon(v.date)) : "Any day"}
             </span>
-            {/* The native date input covers the segment, invisible, so the
-                browser's own picker opens on click and typing still works.
-                No min/max: this renders at build time, so "today" would be
-                stale. The API checks the date. */}
-            <input
-              type="date"
-              aria-label="When, date (optional)"
-              value={v.date}
-              onChange={(e) => set({ date: e.target.value })}
-              onClick={(e) => e.currentTarget.showPicker?.()}
-              className="absolute inset-0 cursor-pointer rounded-full opacity-0"
-            />
+            {/* An invisible button covers the whole segment and opens our
+                calendar under it. */}
+            <DatePicker value={v.date} onChange={(date) => set({ date })}>
+              <button
+                type="button"
+                aria-label={`When: ${v.date ? formatDate(dateAtNoon(v.date), "long") : "any day"}`}
+                className="absolute inset-0 cursor-pointer rounded-full outline-none"
+              />
+            </DatePicker>
           </Segment>
           <Button
             type="submit"
@@ -190,13 +187,13 @@ export function HeaderSearchForm({
                 />
               </Field>
               <Field id="hs-date" label="When (optional)">
-                <Input
-                  id="hs-date"
-                  type="date"
-                  value={v.date}
-                  onChange={(e) => set({ date: e.target.value })}
-                  className="h-12"
-                />
+                <DatePicker value={v.date} onChange={(date) => set({ date })}>
+                  <DateFieldButton
+                    id="hs-date"
+                    value={v.date}
+                    className="h-12"
+                  />
+                </DatePicker>
               </Field>
               <Button type="submit" size="lg" className="mt-2 w-full">
                 <SearchIcon data-icon="inline-start" />

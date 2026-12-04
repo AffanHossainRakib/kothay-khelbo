@@ -8,7 +8,7 @@ This repo is the Next.js web app (Programming Hero assignment B7A7). The API is 
 |---|---|
 | Live app | https://kothaykhelbo.itsaffan.com |
 | Live API | https://api.kothaykhelbo.itsaffan.com/api/v1 |
-| API docs (Postman) | _link added after publishing_ |
+| API docs (Postman) | https://documenter.getpostman.com/view/45904896/2sBYPwZCWs |
 | Demo login | one click on `/login` for Player, Owner and Admin |
 | Demo admin | `admin@kothaykhelbo.demo` / `Admin@1234` |
 

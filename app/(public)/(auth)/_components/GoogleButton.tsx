@@ -78,7 +78,13 @@ export function GoogleButton({ text, onCredential }: Props) {
         strategy="afterInteractive"
         onReady={() => setReady(true)}
       />
-      <div ref={box} className="flex h-10 w-full justify-center" />
+      {/* Google's iframe page is light. In dark mode the page is dark, and a
+          browser paints an iframe whose colour scheme differs from its parent
+          with a white background. Light here keeps it transparent. */}
+      <div
+        ref={box}
+        className="flex h-10 w-full justify-center [color-scheme:light]"
+      />
     </>
   );
 }

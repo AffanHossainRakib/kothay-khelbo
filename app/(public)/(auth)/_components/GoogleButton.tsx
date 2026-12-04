@@ -74,7 +74,9 @@ export function GoogleButton({ text, onCredential }: Props) {
   return (
     <>
       <Script
-        src="https://accounts.google.com/gsi/client"
+        // hl=en: Google first draws a quick placeholder button in the script's
+        // language (the browser's, e.g. Bangla) before its iframe arrives.
+        src="https://accounts.google.com/gsi/client?hl=en"
         strategy="afterInteractive"
         onReady={() => setReady(true)}
       />

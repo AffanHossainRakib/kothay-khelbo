@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 // Default link-preview image for every page that doesn't set its own.
@@ -9,6 +11,14 @@ export const contentType = "image/png";
 const CORAL = "#d93a32";
 const INK = "#222222";
 const LINE = "#dddddd";
+
+// Brand font (Figtree), static weights: the image renderer can't use the
+// woff2 that next/font serves the site. Read once at build time.
+const fontDir = join(process.cwd(), "assets/fonts");
+const [figtreeBold, figtreeExtraBold] = await Promise.all([
+  readFile(join(fontDir, "Figtree-Bold.ttf")),
+  readFile(join(fontDir, "Figtree-ExtraBold.ttf")),
+]);
 
 export default function OpengraphImage() {
   return new ImageResponse(
@@ -22,7 +32,7 @@ export default function OpengraphImage() {
         padding: 72,
         background: "#ffffff",
         color: INK,
-        fontFamily: "sans-serif",
+        fontFamily: "Figtree",
       }}
     >
       <div
@@ -36,7 +46,15 @@ export default function OpengraphImage() {
         kothay khelbo
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
-        <div style={{ fontSize: 72, fontWeight: 700, lineHeight: 1.05 }}>
+        <div
+          style={{
+            fontSize: 80,
+            fontWeight: 700,
+            lineHeight: 1.05,
+            letterSpacing: "-0.02em",
+            maxWidth: 900,
+          }}
+        >
           Free today at turfs across Dhaka.
         </div>
         <div
@@ -59,6 +77,17 @@ export default function OpengraphImage() {
         </div>
       </div>
     </div>,
-    size,
+    {
+      ...size,
+      fonts: [
+        { name: "Figtree", data: figtreeBold, weight: 700, style: "normal" },
+        {
+          name: "Figtree",
+          data: figtreeExtraBold,
+          weight: 800,
+          style: "normal",
+        },
+      ],
+    },
   );
 }

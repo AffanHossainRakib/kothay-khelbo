@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree } from "next/font/google";
+import { baseOpenGraph, siteUrl } from "@/lib/metadata";
 import { Providers } from "./providers";
 import "./globals.css";
 
@@ -13,18 +14,14 @@ const description =
   "See which turfs and courts are free in Aftabnagar, Rampura, Motijheel and Wari, book an hour and pay online.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  ),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Kothay Khelbo: book a turf in Dhaka",
     template: "%s | Kothay Khelbo",
   },
   description,
   openGraph: {
-    type: "website",
-    siteName: "Kothay Khelbo",
-    locale: "en_BD",
+    ...baseOpenGraph,
     title: "Kothay Khelbo: book a turf in Dhaka",
     description,
   },

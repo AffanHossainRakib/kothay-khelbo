@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Skeleton } from "@/components/ui/skeleton";
 import { formatHourRange, formatMoney } from "@/lib/format";
+import { baseOpenGraph } from "@/lib/metadata";
 import { getVenue } from "@/lib/venues";
 import { BookingPanel, BookingPanelSkeleton } from "./_components/BookingPanel";
 import { FieldsTable } from "./_components/FieldsTable";
@@ -26,11 +27,13 @@ export async function generateMetadata({
     title: venue.name,
     description,
     openGraph: {
+      ...baseOpenGraph,
       title: `${venue.name} | Kothay Khelbo`,
       description,
+      // The venue's own cover photo; the site image when it has none.
       images: venue.photos[0]
         ? [{ url: venue.photos[0].url, alt: venue.name }]
-        : undefined,
+        : baseOpenGraph.images,
     },
   };
 }

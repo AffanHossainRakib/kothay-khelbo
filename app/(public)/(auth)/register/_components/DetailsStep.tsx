@@ -17,7 +17,6 @@ import {
 import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
 import { type RegisterInput, registerSchema } from "@/lib/schemas/auth";
-import { googleLogin } from "../../_actions/auth";
 import { GoogleButton } from "../../_components/GoogleButton";
 import { startRegister } from "../_actions/register";
 
@@ -79,14 +78,6 @@ export function DetailsStep({
       toast.error("Couldn't send the code", { description: result.message });
     });
 
-  const onGoogle = (token: string) =>
-    startTransition(async () => {
-      const result = await googleLogin(token);
-      if (result && !result.ok) {
-        toast.error("Google sign-up failed", { description: result.message });
-      }
-    });
-
   return (
     <form onSubmit={form.handleSubmit(onSubmit)} noValidate>
       <FieldGroup>
@@ -139,7 +130,7 @@ export function DetailsStep({
           {pending ? "Sending code…" : "Send verification code"}
         </Button>
         <FieldSeparator>or</FieldSeparator>
-        <GoogleButton text="signup_with" onCredential={onGoogle} />
+        <GoogleButton text="signup_with" disabled={pending} />
       </FieldGroup>
     </form>
   );

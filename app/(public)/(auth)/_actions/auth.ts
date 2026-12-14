@@ -48,17 +48,6 @@ export async function login(input: LoginInput, next?: string | null) {
   return startSession(post("/auth/login", parsed.data), next);
 }
 
-// Players only: the API answers 403 for owner and admin emails.
-export async function googleLogin(
-  idToken: string,
-  next?: string | null,
-): Promise<ActionResult> {
-  if (!idToken) {
-    return { ok: false, message: "Google sign-in failed", fieldErrors: [] };
-  }
-  return startSession(post("/auth/google", { idToken }), next);
-}
-
 // Step 2 of sign-up: the code proves the email, the API creates the player.
 export async function verifyEmail(
   email: string,

@@ -1,7 +1,7 @@
 "use client";
 
 import { zodResolver } from "@hookform/resolvers/zod";
-import { InfoIcon } from "lucide-react";
+import { InfoIcon, TriangleAlertIcon } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useTransition } from "react";
@@ -21,13 +21,25 @@ import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
 import type { ActionResult } from "@/lib/action-result";
 import { type LoginInput, loginSchema } from "@/lib/schemas/auth";
-import { googleLogin, login } from "../../_actions/auth";
+import { login } from "../../_actions/auth";
 import { GoogleButton } from "../../_components/GoogleButton";
 import { DemoLogin } from "./DemoLogin";
+
+// Fixed messages: the URL only carries a code, never text, so a crafted
+// ?googleError= cannot put words in our mouth.
+const GOOGLE_ERRORS: Record<string, string> = {
+  not_allowed:
+    "Google sign-in is for players only. Please log in with your email and password.",
+  cancelled:
+    "Google sign-in was cancelled. You can try again or use your email and password.",
+  failed:
+    "Google sign-in didn't work. Please try again or use your email and password.",
+};
 
 export function LoginForm() {
   const params = useSearchParams();
   const next = params.get("next");
+  const googleError = GOOGLE_ERRORS[params.get("googleError") ?? ""];
   const [pending, startTransition] = useTransition();
   const form = useForm<LoginInput>({
     resolver: zodResolver(loginSchema),
@@ -52,6 +64,12 @@ export function LoginForm() {
           <AlertDescription>
             Your session ended. Log in again to continue.
           </AlertDescription>
+        </Alert>
+      )}
+      {googleError && (
+        <Alert variant="destructive">
+          <TriangleAlertIcon />
+          <AlertDescription>{googleError}</AlertDescription>
         </Alert>
       )}
       <form
@@ -107,10 +125,7 @@ export function LoginForm() {
             {pending ? "Logging in…" : "Log in"}
           </Button>
           <FieldSeparator>or</FieldSeparator>
-          <GoogleButton
-            text="continue_with"
-            onCredential={(token) => run(() => googleLogin(token, next))}
-          />
+          <GoogleButton text="continue_with" next={next} disabled={pending} />
           <p className="-mt-3 text-center text-xs text-muted-foreground">
             Google sign-in is for players. Owners and admins use their password.
           </p>
